@@ -22,6 +22,6 @@ Reads a course schedule from an Excel file, plans each day's walk between campus
 
 ### Tools I work with
 
-**Languages:** Dart · TypeScript · JavaScript · Python · Java · SQL
-**Frameworks:** Flutter · React · Vite · Tailwind CSS · Express · JavaFX
-**Data and AI:** Supabase (PostgreSQL) · SQLite · ChromaDB · Polars · Gemini API · Ollama
+- **Languages:** Dart · TypeScript · JavaScript · Python · Java · SQL
+- **Frameworks:** Flutter · React · Vite · Tailwind CSS · Express · JavaFX
+- **Data and AI:** Supabase (PostgreSQL) · SQLite · ChromaDB · Polars · Gemini API · Ollama
