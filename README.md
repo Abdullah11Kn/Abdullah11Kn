@@ -1,6 +1,6 @@
 ## Hi, I'm Abdullah 👋
 
-Computer Science graduate from **KFUPM**. I build mobile apps, web games and AI-powered tools, often with Arabic-first, right-to-left interfaces.
+Computer Science graduate from KFUPM · Flutter, React, Python, Java · Building mobile apps, AI tools and games.
 
 ---
 
